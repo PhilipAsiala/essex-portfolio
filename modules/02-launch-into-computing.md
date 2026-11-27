@@ -7,7 +7,7 @@ permalink: /modules/02-launch-into-computing/
 
 | | |
 | --- | --- |
-| Module code | *to confirm* |
+| Module code | LIC25_PCOM7E |
 | Cohort | October 2026 A |
 | Dates | Started 19 October 2026; end date *to confirm* |
 | Tutor | Beran Necat |
@@ -23,7 +23,8 @@ The module's stated outcomes, numbered as the handbook numbers them, each follow
 
 | Artefact | Due | Submitted | What it is | Feedback | Link |
 | --- | --- | --- | --- | --- | --- |
-| | | | | | |
+| Unit 3 algorithm analysis | Unit 3 formative | *see repo* | Bubble sort vs quicksort benchmarks | — | [algorithm-analysis](https://github.com/PhilipAsiala/algorithm-analysis) |
+| Unit 4 comparative analysis | Unit 4 formative | 27 November 2026 | Agile vs Waterfall (~500 words); recommendation shaped by USDA SAFe experience | pending | [02-unit4-comparative-analysis]({{ "/artefacts/02-unit4-comparative-analysis/" | relative_url }}) |
 
 Added as each piece of work is set. Feedback is quoted verbatim where I have permission; otherwise summarised. Under each piece of feedback: what I did with it.
 
