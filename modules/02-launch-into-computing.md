@@ -26,6 +26,7 @@ The module's stated outcomes, numbered as the handbook numbers them, each follow
 | Unit 3 algorithm analysis | Unit 3 formative | *see repo* | Bubble sort vs quicksort benchmarks | — | [algorithm-analysis](https://github.com/PhilipAsiala/algorithm-analysis) |
 | Unit 4 comparative analysis | Unit 4 formative | 27 November 2026 | Agile vs Waterfall (~500 words); recommendation shaped by USDA SAFe experience | pending | [02-unit4-comparative-analysis]({{ "/artefacts/02-unit4-comparative-analysis/" | relative_url }}) |
 | Unit 5 data analytics | Unit 5 formative | 27 November 2026 | Global temp anomaly analysis (Pandas/Matplotlib) + storage reflection | pending | [02-unit5-data-analytics]({{ "/artefacts/02-unit5-data-analytics/" | relative_url }}) |
+| Unit 6 AI model | Unit 6 formative | 30 November 2026 | SMS spam classifier (scikit-learn) + ~300-word analysis | pending | [02-unit6-ai-model]({{ "/artefacts/02-unit6-ai-model/" | relative_url }}) |
 
 Added as each piece of work is set. Feedback is quoted verbatim where I have permission; otherwise summarised. Under each piece of feedback: what I did with it.
 
